@@ -48,15 +48,6 @@ Xileno: 30 / 50 = 0.60
 Soma das proporções: 3.10
 ❌ Exposição acima do limite tolerado!
 ```
-
----
-
-## 🧱 Melhorias futuras
-
-- Adicionar campo para tempo de exposição ponderado.  
-- Exportar relatório em PDF.  
-- Integrar com banco de dados de limites da ACGIH.  
-
 ---
 
 👩‍🔧 Desenvolvido por **Débora da Silva Sanches**  
